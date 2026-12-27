@@ -19,6 +19,7 @@
     "LoadPriority": 0,
     "Punchline": "Daily and weekly tracking, achievements, and Big Fish Focus.",
     "AcceptsFeedback": true,
+    "IconUrl": "https://raw.githubusercontent.com/Failcaptain/AetherLog-Dalamud/main/icon.png",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Failcaptain/AetherLog-Dalamud/v0.1.8.0/Aetherlog.Plugin.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Failcaptain/AetherLog-Dalamud/v0.1.8.0/Aetherlog.Plugin.zip"
   }
