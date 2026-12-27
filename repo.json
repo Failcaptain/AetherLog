@@ -3,7 +3,7 @@
     "Author": "Failcaptain",
     "Name": "Aetherlog",
     "InternalName": "Aetherlog.Plugin",
-    "AssemblyVersion": "0.1.10.0",
+    "AssemblyVersion": "0.1.11.0",
     "Description": "Tracks the logged-in character using local game state and saves progress on this computer.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Failcaptain/AetherLog",
@@ -20,7 +20,7 @@
     "Punchline": "Daily and weekly tracking, achievements, and Big Fish Focus.",
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/Failcaptain/AetherLog/main/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Failcaptain/AetherLog/v0.1.10.0/Aetherlog.Plugin.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Failcaptain/AetherLog/v0.1.10.0/Aetherlog.Plugin.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Failcaptain/AetherLog/v0.1.11.0/Aetherlog.Plugin.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Failcaptain/AetherLog/v0.1.11.0/Aetherlog.Plugin.zip"
   }
 ]
